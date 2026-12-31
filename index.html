@@ -158,22 +158,26 @@ nav{gap:10px 16px}
 #law-guide .takeaway small{color:#224d49}
 #law-guide details[open] h3{margin-top:28px}
 
-#prince section,#prince details{scroll-margin-top:24px}
-#prince h2{line-height:1.1}
-#prince h3{font:normal 28px/1.15 Georgia;letter-spacing:-.5px;margin:28px 0 10px}
-#prince-query{font:18px Arial;letter-spacing:normal;margin-top:6px}
-#prince-total{display:block;font:15px Arial;margin:15px 0}
-#prince details{border-top:1px solid #cbc9bc;padding:16px 0}
-#prince summary{cursor:pointer;font:24px/1.18 Georgia;list-style:none;position:relative;padding-right:28px}
-#prince summary::-webkit-details-marker{display:none}
-#prince summary small{display:block;color:#a83217;margin-bottom:6px}
-#prince summary:after{content:'+';position:absolute;right:3px;top:12px;color:#a83217}
-#prince details[open] summary:after{content:'−'}
-#prince summary:hover{color:#a83217}
-#prince .story-lesson{border-left:3px solid #276059;padding-left:16px}
-#prince .story-lesson b{display:block;color:#276059;text-transform:uppercase;font: bold 12px monospace;letter-spacing:1px}
-#prince .row{font:15px Arial}
-#prince-read:disabled{opacity:.5}
+:is(#prince,#mindset) section,:is(#prince,#mindset) details{scroll-margin-top:24px}
+:is(#prince,#mindset) h2{line-height:1.1}
+:is(#prince,#mindset) h3{font:normal 28px/1.15 Georgia;letter-spacing:-.5px;margin:28px 0 10px}
+:is(#mindset-query,#prince-query){font:18px Arial;letter-spacing:normal;margin-top:6px}
+:is(#mindset-total,#prince-total){display:block;font:15px Arial;margin:15px 0}
+:is(#prince,#mindset) details{border-top:1px solid #cbc9bc;padding:16px 0}
+:is(#prince,#mindset) summary{cursor:pointer;font:24px/1.18 Georgia;list-style:none;position:relative;padding-right:28px}
+:is(#prince,#mindset) summary::-webkit-details-marker{display:none}
+:is(#prince,#mindset) summary small{display:block;color:#a83217;margin-bottom:6px}
+:is(#prince,#mindset) summary:after{content:'+';position:absolute;right:3px;top:12px;color:#a83217}
+:is(#prince,#mindset) details[open] summary:after{content:'−'}
+:is(#prince,#mindset) summary:hover{color:#a83217}
+:is(#prince,#mindset) .story-lesson{border-left:3px solid #276059;padding-left:16px}
+:is(#prince,#mindset) .story-lesson b{display:block;color:#276059;text-transform:uppercase;font: bold 12px monospace;letter-spacing:1px}
+:is(#prince,#mindset) .row{font:15px Arial}
+:is(#mindset-read,#prince-read):disabled{opacity:.5}
+#mindset .mind-story{border-top:1px solid #d7d0bd;margin-top:24px}
+#mindset .mind-story h3{margin-bottom:0}
+#mindset .mind-story small{color:#a83217}
+#mindset-practice output:not(:empty){padding:12px;background:#fffaf0}
 </style>
 <header><a href="#home"><b>✳</b> Odd Notes</a><small>A journal of curiosities</small></header>
 <nav aria-label="Categories"><a href="#home">All posts</a></nav>
@@ -1233,7 +1237,122 @@ nav{gap:10px 16px}
 <p>Castruccio could win battles. Pagolo would have to live with the enemies those victories created. By advising peace, the old commander finally judged his achievements from the perspective of the person inheriting them.</p>
 <p>Try that test on any decision in the book. Who inherits the benefits? Who inherits the enemies? What still works when the person who made it all happen leaves?</p>
 <p>For another reading of the spectacle in Cesena, compare <a href="#prince-7">Machiavelli’s chapter 7</a> with <a href="#law-26">Robert Greene’s law 26</a>.</p>
-<a href="#prince-guide">↑ Return to the chapter guide</a></section></article></main>
+<a href="#prince-guide">↑ Return to the chapter guide</a></section></article><article id="mindset" data-category="Psychology" data-description="Why would a child ask for a harder puzzle? Explore eight chapters on learning, praise, competition and starting again." hidden>
+<div class="hero"><div><small class="issue">Note 007 · Psychology</small>
+<h1>Mindset</h1><p><em>The New Psychology of Success</em><br>Carol S. Dweck</p>
+<p>A child reaches the puzzle he can’t solve. He rubs his hands together. What does he see that the rest of us miss?</p>
+<a href="#mindset-guide">Read the eight chapters ↓</a></div>
+<svg viewBox="0 0 500 380" role="img" aria-label="A sprout grows from the fold of an open book towards a red sun">
+<defs><pattern id="mind-grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M0 25V0H25" stroke="#d8c9aa" fill="none"/></pattern></defs>
+<rect width="500" height="380" fill="#f2e6cc"/><rect width="500" height="380" fill="url(#mind-grid)"/>
+<circle cx="295" cy="134" r="108" fill="#d85330"/>
+<path fill="#192f32" d="M40 253Q148 214 250 278Q352 214 460 253V333Q356 295 250 351Q144 295 40 333Z"/>
+<path fill="#fff5d9" stroke="#192f32" stroke-width="4" d="M55 228Q150 196 250 277Q350 196 445 228V314Q344 287 250 339Q156 287 55 314Z"/>
+<path fill="#fffaf0" stroke="#192f32" stroke-width="4" d="M76 205Q165 190 250 265Q335 190 424 205V293Q337 280 250 336Q163 280 76 293Z"/>
+<path stroke="#9b9575" stroke-width="3" fill="none" d="M95 231Q157 222 219 270M95 247Q157 238 219 286M95 263Q157 254 219 302M405 231Q343 222 281 270M405 247Q343 238 281 286M405 263Q343 254 281 302"/>
+<path stroke="#193f38" stroke-width="7" fill="none" d="M250 333V236Q217 130 308 70"/>
+<path fill="#285f51" d="M244 232Q130 241 103 128Q207 117 244 232M245 197Q261 108 393 135Q336 222 245 197M247 142Q163 111 185 36Q262 53 247 142"/>
+<path fill="#16423f" d="M263 118Q257 52 356 39Q353 105 263 118"/>
+<path fill="none" stroke="#b9c490" stroke-width="3" d="M130 148L228 219M257 191L361 147M198 55L240 128M274 107L337 54"/>
+</svg></div>
+<section><h2>Two ways to hear the same result</h2>
+<p>Imagine getting six questions right out of ten. You can spend the walk home wondering what the score says about you. Or you can look at the four misses and discover that three depend on the same missing skill. Suddenly you know what to ask about tomorrow.</p>
+<p>That shift is the subject of this book. Dweck calls the belief that ability is largely settled a <em>fixed mindset</em>. A <em>growth mindset</em> leaves room for development. The same person might welcome corrections on a cricket pitch and dread them in a meeting.</p>
+<p>One of the most important warnings in this edition comes late. Praising someone for working hard while leaving them stuck can be another way of giving up on them.</p>
+<div class="question"><small>Choose a starting point</small><p>Studying for an exam? Try <a href="#mindset-3">the chemistry classroom</a>.</p><p>Leading a team? Find out <a href="#mindset-5">where bad news goes</a>.</p><p>Helping a disappointed child? Meet <a href="#mindset-7">Elizabeth after her gymnastics competition</a>.</p></div>
+</section>
+<section id="mindset-guide"><h2>Chapter by chapter</h2>
+<p>These retellings follow the updated 2016 edition. The page numbers refer to the 283-page PDF. Dweck draws on experiments, interviews, biographies and imagined dilemmas. A memorable life story illustrates an idea but cannot establish what caused a person’s success.</p>
+<label for="mindset-query">Search by chapter, person or idea</label>
+<input type="search" id="mindset-query" placeholder="Try 4, praise or Jordan">
+<div class="lenses"><button type="button" id="mindset-read">Expand all</button><button type="button" id="mindset-clear">Reset</button></div>
+<output id="mindset-total" aria-live="polite"></output>
+<details id="mindset-1"><summary><small>Chapter 01 · PDF 9–19</small>The Mindsets</summary>
+<h3>What does a hard problem tell you?</h3><p>Dweck calls a belief that your basic qualities are settled a fixed mindset. A growth mindset leaves room for abilities to develop through practice, instruction and experience. The difference shows up most clearly when yesterday’s skills stop working.</p>
+<div class="mind-story"><h3>The children who welcomed harder puzzles</h3><small>PDF 9–10</small><p>Dweck gave children puzzles that became increasingly difficult. She expected to see how they handled discouragement. Instead, one child rubbed his hands together in anticipation. Another welcomed the chance to learn. They had understood the hardest puzzles as the point of the exercise.</p><p class="story-lesson"><b>Lesson</b>The same difficulty can feel like exposure or an invitation. Decide what you want to discover before checking whether you got the answer right.</p></div>
+<div class="mind-story"><h3>The seating chart</h3><small>PDF 10–12</small><p>Dweck recalls her sixth-grade teacher, Mrs. Wilson, seating pupils by IQ and reserving little privileges for the highest scorers. Even pupils near the top worried about losing their place. Dweck contrasts this with Alfred Binet’s interest in identifying children who needed educational help.</p><p class="story-lesson"><b>Lesson</b>A score can direct help or distribute status. What you do with it teaches people which purpose matters.</p></div>
+<div class="mind-story"><h3>A thoroughly ordinary bad day</h3><small>PDF 12–14</small><p>In a thought experiment you receive a C+ on a midterm, find a parking ticket and call a distracted friend. Some respondents turned these three events into a sweeping judgment about their worth. Others were equally upset but could still imagine reviewing the exam, dealing with the ticket and calling back.</p><p class="story-lesson"><b>Lesson</b>Separate the events before explaining them. Three problems with different remedies can feel impossible once you turn them into a single verdict about yourself.</p></div>
+<div class="mind-story"><h3>Who knows their weaknesses?</h3><small>PDF 15–17</small><p>In the research Dweck describes, people who believed improvement was possible tended to judge their strengths and weaknesses more accurately. If an unflattering result could guide tomorrow’s work, there was less reason to distort it.</p><p class="story-lesson"><b>Lesson</b>A willingness to change starts with an honest estimate of where you are.</p></div><p class="question"><small>Try it yourself</small>Choose one ability you describe as something you were born without. What would count as a small, observable improvement?</p><div class="row"><a href="#mindset-1">Link to chapter 1</a><a href="#mindset-2">Continue →</a></div></details>
+<details id="mindset-2"><summary><small>Chapter 02 · PDF 20–55</small>Inside the Mindsets</summary>
+<h3>The hidden cost of looking clever</h3><p>The two mindsets give different meanings to success, failure and effort. If success means proving ability, an easy win feels reassuring. If it means extending ability, an easy win may tell you very little.</p>
+<div class="mind-story"><h3>The course students wanted to avoid</h3><small>PDF 21–23</small><p>At a Hong Kong university where English was essential, incoming students with weaker English were asked about a possible support course. Those who saw intelligence as fixed were less interested. Taking the very course that could help meant publicly acknowledging a weakness.</p><p class="story-lesson"><b>Lesson</b>Make help easy to request. A useful resource goes unused when accepting it carries a social penalty.</p></div>
+<div class="mind-story"><h3>Waiting for the right answer</h3><small>PDF 22–23</small><p>In a laboratory task, participants learned whether their answers were correct and then saw information that could help them improve. Some concentrated on the verdict. Others stayed attentive to the correction and were better placed to answer later.</p><p class="story-lesson"><b>Lesson</b>The most useful part of feedback often arrives after the moment you discover your score.</p></div>
+<div class="mind-story"><h3>Patricia Miranda starts at the bottom again</h3><small>PDF 25–27</small><p>A humiliating wrestling defeat left Miranda in tears, then curious about how far disciplined work could take her. She eventually won Olympic bronze. With a reputation finally established in sport, she chose another demanding beginning at Yale Law School.</p><p class="story-lesson"><b>Lesson</b>One sign of confidence is the willingness to become a beginner in public again.</p></div>
+<div class="mind-story"><h3>A test taken too early</h3><small>PDF 29–32</small><p>Dweck describes young students treating a single test as if it could reveal both their present intelligence and their adult potential. She sets those predictions beside accomplished people whose early work had seemed unpromising to experts.</p><p class="story-lesson"><b>Lesson</b>A test samples performance under particular conditions. It cannot observe the education, opportunities or decisions still ahead.</p></div>
+<div class="mind-story"><h3>Jim Marshall runs the wrong way</h3><small>PDF 35–37</small><p>The Minnesota Vikings defender recovered a loose football and ran towards his own end zone, giving the opposing team points. The mistake unfolded on national television. At halftime he faced what had happened, then returned to contribute to his team’s victory. He later spoke publicly about his mistake.</p><p class="story-lesson"><b>Lesson</b>Acknowledge a mistake precisely enough to repair it. Refusing to let it define you makes that admission easier.</p></div>
+<div class="mind-story"><h3>The violinist who stopped bringing her violin</h3><small>PDF 43–46</small><p>Nadja Salerno-Sonnenberg had performed with a major orchestra as a child. At Juilliard, changing awkward habits meant risking the possibility that even her best effort might disappoint. She began arriving without her instrument. Teacher Dorothy DeLay eventually made continued lessons conditional on bringing it.</p><p class="story-lesson"><b>Lesson</b>Withholding effort can preserve an excuse. A demanding teacher can help by making the next act of participation clear and manageable.</p></div>
+<div class="mind-story"><h3>A golfer chooses a difficult field</h3><small>PDF 47–54</small><p>Teenage golfer Michelle Wie entered a PGA event against experienced men. Critics worried that failing to make the cut might destroy her confidence. Dweck asks what Wie could learn by playing against stronger competitors and seeing exactly where her game fell short.</p><p class="story-lesson"><b>Lesson</b>Decide beforehand what makes a hard attempt worthwhile. A competition can give you useful information even if you leave without a prize.</p></div><p class="question"><small>Try it yourself</small>After a setback, write down one accurate sentence about what happened and one action that remains within your control.</p><div class="row"><a href="#mindset-2">Link to chapter 2</a><a href="#mindset-3">Continue →</a></div></details>
+<details id="mindset-3"><summary><small>Chapter 03 · PDF 56–81</small>The Truth About Ability and Accomplishment</summary>
+<h3>What talent looks like up close</h3><p>We often meet an expert after years of learning have disappeared from view. Dweck brings the workshops, teachers, opportunities and social expectations back into the story. People begin with different advantages and face different barriers.</p>
+<div class="mind-story"><h3>The crowded workshop behind Edison</h3><small>PDF 56–57</small><p>Asked to picture Thomas Edison, people imagine a solitary inventor. Dweck takes us to Menlo Park, where skilled colleagues worked on many experiments, drawing on previous discoveries. Even the questions worth pursuing emerged from a long process.</p><p class="story-lesson"><b>Lesson</b>When you admire a breakthrough, look for the people, tools and failed trials that made it possible.</p></div>
+<div class="mind-story"><h3>The homework nobody had solved</h3><small>PDF 58–60</small><p>George Dantzig arrived late to a mathematics class and copied two problems from the board. Assuming they were homework, he worked through unusual difficulty and submitted solutions. Only later did he learn that the problems had been open research questions.</p><p class="story-lesson"><b>Lesson</b>Expectations influence how long we stay with uncertainty. His training mattered too. Optimism alone did not solve the mathematics.</p></div>
+<div class="mind-story"><h3>Two ways to study chemistry</h3><small>PDF 60–62</small><p>Students in a demanding premedical chemistry course could spend long hours memorising notes and repeating familiar exercises. Others looked for the principles behind mistakes and tried explaining how ideas connected. The latter approach gave them a way to recover after a poor first result.</p><p class="story-lesson"><b>Lesson</b>Count what you can explain or apply without notes. Time spent at a desk tells you much less.</p></div>
+<div class="mind-story"><h3>Calculus at Garfield High</h3><small>PDF 63–66</small><p>Many outsiders saw little prospect of advanced mathematics at the Los Angeles school. Jaime Escalante and colleagues built a route into calculus through preparation, demanding work and sustained teaching. Students previously overlooked began passing advanced exams.</p><p class="story-lesson"><b>Lesson</b>Raising expectations becomes useful when somebody also builds the steps students need to reach them.</p></div>
+<div class="mind-story"><h3>Drawing is partly a way of seeing</h3><small>PDF 67–71</small><p>Dweck points to beginners’ portraits before and after Betty Edwards’s drawing instruction. Learning to notice edges, proportions and spaces changed what they could put on paper. She also traces the long experimentation behind Jackson Pollock’s apparently spontaneous style.</p><p class="story-lesson"><b>Lesson</b>Break the word talent into smaller skills. You might need to train your eye before training your hand.</p></div>
+<div class="mind-story"><h3>How a compliment changed the next choice</h3><small>PDF 71–74</small><p>After an initial success, children received praise focused on intelligence or on their work. When offered another task, many praised for intelligence preferred a safe challenge. After harder problems, some even inflated their scores when reporting them to another child.</p><p class="story-lesson"><b>Lesson</b>Praise can create something to protect. Describe the useful move you saw so the learner knows what to repeat.</p></div>
+<div class="mind-story"><h3>The weight of a stereotype</h3><small>PDF 74–79</small><p>Dweck discusses studies in which making a negative stereotype salient changed performance on demanding tasks. A student may have to solve the problem while also worrying about confirming a judgment about an entire group.</p><p class="story-lesson"><b>Lesson</b>Change the testing and teaching environment. Asking the person facing prejudice to think more positively leaves the source of pressure untouched.</p></div>
+<div class="mind-story"><h3>Three sisters at the chessboard</h3><small>PDF 79–80</small><p>The Polgár sisters grew up with intensive chess teaching, strong competition and a family convinced that girls could excel in a field dominated by men. All three reached exceptional levels.</p><p class="story-lesson"><b>Lesson</b>Their achievements challenge assumptions about who belongs in chess. One family’s experience cannot tell us that identical practice will produce identical outcomes for everyone.</p></div><p class="question"><small>Try it yourself</small>Pick a skill you admire. Identify one component to practise and one person who could tell you whether your method is working.</p><div class="row"><a href="#mindset-3">Link to chapter 3</a><a href="#mindset-4">Continue →</a></div></details>
+<details id="mindset-4"><summary><small>Chapter 04 · PDF 82–105</small>Sports · The Mindset of a Champion</summary>
+<h3>The season after the scouts leave</h3><p>Scouts can see speed, reach and coordination. A season also tests how a player responds to a slump, learns a new role and contributes when somebody else is getting the applause.</p>
+<div class="mind-story"><h3>Billy Beane and Lenny Dykstra</h3><small>PDF 82–84</small><p>Scouts loved Beane’s physical gifts. Professional baseball brought repeated failure, and a bad at-bat could consume him. Dykstra, who looked less impressive to scouts, approached intimidating pitchers with curiosity and confidence. Beane later helped reconsider how baseball teams evaluate players.</p><p class="story-lesson"><b>Lesson</b>A selection process can overvalue what is easy to see on one afternoon and miss who will keep learning over a season.</p></div>
+<div class="mind-story"><h3>Ali studies Liston</h3><small>PDF 84–86</small><p>Muhammad Ali did not fit every convention of heavyweight boxing. In preparing for Sonny Liston, he studied his opponent’s patterns and how Liston might react under pressure. What spectators saw as bravado had a quieter counterpart in preparation.</p><p class="story-lesson"><b>Lesson</b>Look underneath a performer’s public style. An unusual approach can be the result of careful observation.</p></div>
+<div class="mind-story"><h3>Jordan, Ruth and the missing practice years</h3><small>PDF 85–87</small><p>Michael Jordan missed a place on his high school varsity team and worked on the gaps in his game. Babe Ruth’s popular image as a carefree slugger obscures years immersed in baseball. Dweck uses both careers to question the picture of effortless greatness.</p><p class="story-lesson"><b>Lesson</b>A highlight reel starts too late. To learn from somebody, examine what they changed between one season and the next.</p></div>
+<div class="mind-story"><h3>Wilma Rudolph and Maury Wills</h3><small>PDF 87–89</small><p>Rudolph’s route to Olympic sprinting included childhood illness, rehabilitation and sustained family help. Wills spent years in minor-league baseball before changing how he hit and turning his speed into an advantage on the bases.</p><p class="story-lesson"><b>Lesson</b>Persistence took different forms. One story depends on a support network, the other on a change in technique.</p></div>
+<div class="mind-story"><h3>What happens when the game turns?</h3><small>PDF 90–96</small><p>Dweck contrasts Pedro Martínez’s visible frustration in high-pressure games with players such as Pete Sampras who could recover concentration after losing ground. She calls the capacity to keep working under pressure part of athletic character.</p><p class="story-lesson"><b>Lesson</b>Practise a response to a bad moment while training. A single incident is weak evidence about an athlete’s entire personality.</p></div>
+<div class="mind-story"><h3>Why rebuild a winning swing?</h3><small>PDF 96–100</small><p>Tiger Woods worked on major changes to his swing even after extraordinary success. Changing familiar movements risked worse results in the short term. His aim was a game he could rely on across more situations.</p><p class="story-lesson"><b>Lesson</b>A weakness can be worth addressing while you are winning. Allow a fair period for a new technique to settle.</p></div>
+<div class="mind-story"><h3>The team behind a solitary swimmer</h3><small>PDF 101–104</small><p>Diana Nyad appears alone in open water, yet a long swim depends on people coordinating safety, navigation and supplies. In basketball, Dweck asks how a team changes when a star is willing to learn a less prestigious position.</p><p class="story-lesson"><b>Lesson</b>Name the people and roles on which your performance depends. Sometimes the biggest improvement is learning to make someone else more effective.</p></div><p class="question"><small>Try it yourself</small>Choose a measure of progress you can record even on a day you lose.</p><div class="row"><a href="#mindset-4">Link to chapter 4</a><a href="#mindset-5">Continue →</a></div></details>
+<details id="mindset-5"><summary><small>Chapter 05 · PDF 106–140</small>Business · Mindset and Leadership</summary>
+<h3>Where does the bad news go?</h3><p>Dweck asks what happens when an entire organisation prizes the appearance of genius. Watch the path of a failed experiment. Does the information travel to somebody who can help, or does everyone have a reason to bury it?</p>
+<div class="mind-story"><h3>Enron’s expensive reputation</h3><small>PDF 106–109</small><p>Enron competed for brilliant recruits and celebrated stars. In Dweck’s reading, admitting a failing project threatened the very identity that won people status. She contrasts this with leaders in Jim Collins’s research who kept asking uncomfortable questions. Mindset is one lens on the scandal, not a complete account of the fraud.</p><p class="story-lesson"><b>Lesson</b>When prestige depends on always being right, hiding mistakes can look safer than fixing them.</p></div>
+<div class="mind-story"><h3>The simulated company</h3><small>PDF 108–109</small><p>Robert Wood and Albert Bandura asked participants to assign workers to jobs and respond to productivity feedback. Some approached the simulation as a test of underlying managerial ability. Others understood it as a skill they could develop. As difficulties mounted, the second group kept experimenting and improved its decisions.</p><p class="story-lesson"><b>Lesson</b>Treat an early management decision as a hypothesis. Decide which evidence would make you revise it.</p></div>
+<div class="mind-story"><h3>When a turnaround becomes a personal legend</h3><small>PDF 110–120</small><p>Lee Iacocca helped rescue Chrysler, yet Dweck describes him later resisting lessons his staff drew from Honda. She pairs his story with Al Dunlap’s appetite for spectacular cuts and the rivalry around the AOL–Time Warner merger. A leader’s public standing could rise while employees struggled to solve problems.</p><p class="story-lesson"><b>Lesson</b>Separate the question of who deserves credit for yesterday’s rescue from who has the best evidence today.</p></div>
+<div class="mind-story"><h3>Jack Welch’s costly purchase</h3><small>PDF 121–125</small><p>At General Electric, confidence in his judgment helped lead Welch into the disastrous purchase of Kidder, Peabody. Dweck follows his efforts to invite criticism and let useful ideas travel across rank and department boundaries.</p><p class="story-lesson"><b>Lesson</b>The clearest evidence that a leader learnt from a loss is a change in who gets heard before the next decision.</p></div>
+<div class="mind-story"><h3>The chief executive with weekend homework</h3><small>PDF 125–128</small><p>At IBM, Lou Gerstner listened to customers frustrated by departments that could not work together. At Xerox, Anne Mulcahy took binders home to learn how debt, stock and taxes affected a fragile balance sheet. Both executives had to become students of the businesses they led.</p><p class="story-lesson"><b>Lesson</b>A senior title gives you permission to ask basic questions. Use it before making irreversible decisions.</p></div>
+<div class="mind-story"><h3>The meeting where nobody objected</h3><small>PDF 129–131</small><p>Dweck revisits the Bay of Pigs decision. Some of President Kennedy’s advisers were privately uneasy, yet the plan proceeded without the scrutiny it needed. She contrasts that silence with Churchill’s deliberate arrangement for unwelcome news to reach him.</p><p class="story-lesson"><b>Lesson</b>Before accepting unanimous agreement, ask people to write down their strongest objection independently.</p></div>
+<div class="mind-story"><h3>Can you teach someone to negotiate?</h3><small>PDF 132–136</small><p>In the negotiation studies Dweck describes, beliefs about whether bargaining could be learnt influenced how participants approached setbacks. Related work on managers found that fixed impressions could keep a supervisor from noticing an employee’s improvement.</p><p class="story-lesson"><b>Lesson</b>Reassess people using recent work. Yesterday’s performance review should give you a question to investigate at the next one.</p></div>
+<div class="mind-story"><h3>When a company has a mindset</h3><small>PDF 137–140</small><p>In research added to this edition, employees described whether their companies saw talent as rare and fixed or widely developable. Those reporting a stronger development culture also reported more trust and ownership. These are employee perceptions, so the findings alone cannot establish what caused what.</p><p class="story-lesson"><b>Lesson</b>Look at who gets stretch assignments, second chances and mentoring. Those decisions convey more than a slogan on a wall.</p></div><p class="question"><small>Try it yourself</small>At your next project review, ask what the team found out that would have been useful to know a month earlier.</p><div class="row"><a href="#mindset-5">Link to chapter 5</a><a href="#mindset-6">Continue →</a></div></details>
+<details id="mindset-6"><summary><small>Chapter 06 · PDF 141–166</small>Relationships · Mindsets in Love (or Not)</summary>
+<h3>The trouble with expecting people to read minds</h3><p>In a relationship, beliefs about three things interact. Can I change? Can the other person change? Can the pattern between us change? Dweck examines what happens when a disagreement seems to settle all three questions.</p>
+<div class="mind-story"><h3>The reception without a wedding</h3><small>PDF 141–144</small><p>Nicole Contos arrived at church in her wedding dress. The best man told her the groom was not coming. Her family chose to go ahead with the dinner and asked what she wanted. She changed into a black dress and danced at the reception.</p><p class="story-lesson"><b>Lesson</b>She could choose what to do with the next hour even though she had no control over the groom’s decision. Nobody owes an audience an immediate recovery.</p></div>
+<div class="mind-story"><h3>The perfect apartment that caused a fight</h3><small>PDF 145–148</small><p>A man found a little Greenwich Village apartment and imagined the exciting life he and his partner would have. She had spent years in cramped accommodation and imagined marriage as the chance to leave it behind. Each had assumed the other shared a picture neither had described.</p><p class="story-lesson"><b>Lesson</b>Before treating disappointment as proof that a partner does not care, compare the expectations you each brought into the room.</p></div>
+<div class="mind-story"><h3>When a disagreement becomes a trial</h3><small>PDF 148–153</small><p>In the couples Dweck describes, one forgotten task or awkward exchange could become evidence of permanent selfishness. Once one partner had to be the defective person, each rushed to prove the other guilty. The original practical problem went unsolved.</p><p class="story-lesson"><b>Lesson</b>Describe a specific action, its effect and a request. Accountability is easier to discuss when nobody has to defend their entire character.</p></div>
+<div class="mind-story"><h3>The hotel staff greeted Susan</h3><small>PDF 153–155</small><p>Martin was successful in his own field, yet small signs of attention to Susan felt threatening. At a conference, hotel staff greeted her warmly because she had chatted with them earlier. What looked like a friendly welcome to her became another comparison for him.</p><p class="story-lesson"><b>Lesson</b>A partner’s social ease or professional success does not subtract from your own. Notice when comparison is crowding out curiosity.</p></div>
+<div class="mind-story"><h3>Learning to disagree and choosing friends</h3><small>PDF 155–158</small><p>James responded to his partner’s angry outbursts by inviting her to explain what had upset her. Over time she could begin with the explanation. Dweck also recalls a friend who tolerated plenty of eccentricities but drew a line at people who consistently made her feel diminished.</p><p class="story-lesson"><b>Lesson</b>Improvement requires willing participation. Believing people can change leaves you free to set boundaries and leave harmful relationships.</p></div>
+<div class="mind-story"><h3>The first minutes of a shy conversation</h3><small>PDF 158–160</small><p>In Jennifer Beer’s research, shy participants initially appeared nervous regardless of their beliefs. As the exchange went on, those who felt social skills could develop became more engaged. The opening moments did a poor job of predicting the whole encounter.</p><p class="story-lesson"><b>Lesson</b>Give an awkward beginning time to become a conversation. One sincere follow-up question can be a useful practice goal.</p></div>
+<div class="mind-story"><h3>Darla’s classmates change sides</h3><small>PDF 160–166</small><p>Classmates once gained approval by tormenting Darla. After sustained work at school, some of those same peers helped her find friends and defended her when others targeted her in middle school. Dweck also describes adults recruiting influential pupils to help stop exclusion.</p><p class="story-lesson"><b>Lesson</b>Adults must protect the child being harmed. Changing what earns approval in the group gives bystanders a way to become allies.</p></div><p class="question"><small>Try it yourself</small>Think of an expectation someone failed to meet. Could they have known exactly what you wanted from what you actually said?</p><div class="row"><a href="#mindset-6">Link to chapter 6</a><a href="#mindset-7">Continue →</a></div></details>
+<details id="mindset-7"><summary><small>Chapter 07 · PDF 167–209</small>Parents, Teachers, and Coaches · Where Do Mindsets Come From?</summary>
+<h3>What the child hears after the result</h3><p>Children infer what adults value from praise, correction, opportunities and reactions to failure. This chapter asks readers to listen for the hidden message in a well-meant compliment and to recognise when encouragement has become an excuse to withhold help.</p>
+<div class="mind-story"><h3>The trap in a quick compliment</h3><small>PDF 167–173</small><p>A child finishes a puzzle quickly. An adult congratulates her on being clever. Dweck asks what she might infer when tomorrow’s puzzle takes an hour. The compliment may have linked ability to speed so tightly that struggling feels shameful.</p><p class="story-lesson"><b>Lesson</b>Describe something true and repeatable, such as checking the corner pieces or trying a different arrangement. If it was easy, offer a more interesting puzzle.</p></div>
+<div class="mind-story"><h3>Elizabeth goes home without a ribbon</h3><small>PDF 173–176</small><p>Elizabeth expected to win at her gymnastics meet. When she came home empty-handed, her father acknowledged the disappointment and explained how much more the other gymnasts had practised. He helped her understand what training would involve if she wanted to compete at that level.</p><p class="story-lesson"><b>Lesson</b>Comfort and honest feedback belong together. Help the child choose whether the goal matters enough to pursue.</p></div>
+<div class="mind-story"><h3>The lesson after breaking a rule</h3><small>PDF 176–182</small><p>Dweck contrasts angry judgments with a family discussion about Alyssa’s plans and how she would get home. Even if her parents ultimately refused permission, she had to consider practical risks and possible arrangements.</p><p class="story-lesson"><b>Lesson</b>A consequence can stop a behaviour today. Teaching the missing planning skill gives a child something to use tomorrow.</p></div>
+<div class="mind-story"><h3>Whose ambition is it?</h3><small>PDF 182–185</small><p>The young violinist Yura Lee describes being able to enjoy performing without carrying the burden of a parent’s identity onto the stage. Dweck contrasts that freedom with children who experience each result as a test of whether they deserve approval.</p><p class="story-lesson"><b>Lesson</b>Ask whose dream a demanding schedule serves. Keep affection independent of the outcome.</p></div>
+<div class="mind-story"><h3>Marva Collins refuses to write Gary off</h3><small>PDF 185–193</small><p>When Gary refused to work, teacher Marva Collins stayed engaged and challenged him to make a choice about his education. Alongside Collins, Dweck describes Rafe Esquith and violin teacher Dorothy DeLay, who combined demanding material with careful attention to what each pupil needed next.</p><p class="story-lesson"><b>Lesson</b>High expectations require the teacher to keep learning too. If a pupil repeatedly fails, examine the instruction as closely as the effort.</p></div>
+<div class="mind-story"><h3>Two coaches and a mistake</h3><small>PDF 194–200</small><p>Bobby Knight’s players could find themselves concentrating on avoiding his anger after an error. John Wooden put daily preparation at the centre of his UCLA programme and adapted his treatment to individual players. Both won games. Dweck asks what players carried away from the experience.</p><p class="story-lesson"><b>Lesson</b>Notice where attention goes after a correction. Is the player thinking about the next move or the coach’s reaction?</p></div>
+<div class="mind-story"><h3>The loss Pat Summitt wanted repeated</h3><small>PDF 200–201</small><p>After a difficult season, Tennessee finally committed fully against Old Dominion and still lost. The players were crushed. Summitt recognised a quality of play worth repeating and told them why. Two months later they were national champions.</p><p class="story-lesson"><b>Lesson</b>Separate a useful change in performance from the immediate score. Naming what improved gives the team something specific to reproduce.</p></div>
+<div class="mind-story"><h3>When growth talk becomes empty</h3><small>PDF 201–209</small><p>Dweck calls out adults who praise effort automatically, announce that everybody can succeed and then leave a struggling child using the same ineffective strategy. Another warning sign is blaming a pupil’s mindset instead of asking what support is missing.</p><p class="story-lesson"><b>Lesson</b>If hard work has stalled, acknowledge it and help choose a different strategy, resource or teacher. Check whether the change actually improves learning.</p></div><p class="question"><small>Try it yourself</small>Replace one vague compliment with a specific observation and one question that helps the learner choose their next move.</p><div class="row"><a href="#mindset-7">Link to chapter 7</a><a href="#mindset-8">Continue →</a></div></details>
+<details id="mindset-8"><summary><small>Chapter 08 · PDF 210–248</small>Changing Mindsets</summary>
+<h3>What to do when the old voice returns</h3><p>Dweck closes with practice rather than a promise of permanent transformation. She describes learning to recognise the situations that trigger self-protection, understanding what that reaction is trying to do and taking a specific step despite it.</p>
+<div class="mind-story"><h3>The child who could not write her name in the right place</h3><small>PDF 210–214</small><p>After a school move, young Carol found herself in a class that already knew routines nobody had shown her. Asked to put her name in the right place on a sheet, she cried. As an adult she could finally imagine asking the teacher to demonstrate it.</p><p class="story-lesson"><b>Lesson</b>A child may interpret missing information as evidence of inadequacy. Make it ordinary to ask for an example.</p></div>
+<div class="mind-story"><h3>Jimmy asks a question</h3><small>PDF 214–219</small><p>In a workshop about learning and the brain, a pupil who had seemed completely disengaged suddenly wanted to know whether his difficulties were permanent. Dweck describes follow-up work on study habits and Brainology, an interactive programme designed to help students practise these ideas.</p><p class="story-lesson"><b>Lesson</b>Apparent indifference can protect someone who cares deeply. Pair a credible reason for hope with instruction in what to do next.</p></div>
+<div class="mind-story"><h3>The report that never gets started</h3><small>PDF 219–225</small><p>Dweck contrasts a broad intention to improve with a plan tied to a particular time, place and cue, drawing on Peter Gollwitzer’s work. In a separate exercise, an overwhelmed rookie quarterback can turn a frightening debut into questions about what he needs to learn.</p><p class="story-lesson"><b>Lesson</b>Make the first move small enough to recognise when the moment arrives. Decide what you will do after breakfast, at your desk, with the report open.</p></div>
+<div class="mind-story"><h3>When the old story protects you</h3><small>PDF 225–228</small><p>One imagined reader feels above an entry-level job. Another experiences the end of a marriage as proof of being unlovable. Both reactions offer a sweeping explanation that leaves little room for a useful next step.</p><p class="story-lesson"><b>Lesson</b>Ask what the old explanation protects you from feeling. Then choose one piece of information you can gather without deciding your entire future.</p></div>
+<div class="mind-story"><h3>The child who had to win</h3><small>PDF 229–231</small><p>A child turns even a family board game into a test of superiority. Instead of lecturing him about his attitude, the adults begin sharing their own mistakes, struggles and discoveries at dinner. Eventually he joins in and notices when adults themselves slip into rigid thinking.</p><p class="story-lesson"><b>Lesson</b>Change what gets attention at home. A child learns more from seeing an adult revise a decision than from hearing a perfect speech about humility.</p></div>
+<div class="mind-story"><h3>The daughter already working too hard</h3><small>PDF 231–233</small><p>An exhausted pupil is told to sleep earlier. That leaves fewer hours for the same impossible workload. With help, her family begins to question its emphasis on grades and the assumption that the most pressured school must be the best choice.</p><p class="story-lesson"><b>Lesson</b>Sometimes the responsible change is a lighter load or a different environment. Adding another instruction to an overloaded person may make things worse.</p></div>
+<div class="mind-story"><h3>The argument that keeps coming back</h3><small>PDF 233–238</small><p>A missed household responsibility is interpreted as evidence of disrespect. Anger follows, then retaliation. Dweck asks readers to notice the interpretation between the event and the reaction and to keep practising a different response even after a few good weeks.</p><p class="story-lesson"><b>Lesson</b>A resolution to stay calm needs a plan for the next familiar trigger. Keep the supports that helped after the first improvement.</p></div>
+<div class="mind-story"><h3>The couple who stopped practising</h3><small>PDF 237–238</small><p>Marlene and Scott learnt in counselling to notice thoughtful gestures instead of pouncing on faults. As affection returned, they concluded that a good relationship should now take care of itself. They stopped the practices that had helped. Soon they were quarrelling again, bitterly disappointed that the improvement had faded.</p><p class="story-lesson"><b>Lesson</b>Keep a small version of the habit that made things better. Improvement is evidence that the practice may be working.</p></div>
+<div class="mind-story"><h3>Giving the inner critic a name</h3><small>PDF 238–244</small><p>One student called a defensive part of herself Henrietta. Another, rejected by The Stanford Daily while her roommate succeeded, recognised the voice that turned the rejection into a verdict on her talent. She later contacted the paper to ask whether it needed writers. It did, and she got a job.</p><p class="story-lesson"><b>Lesson</b>Dweck’s sequence is to accept that a fixed response exists, recognise its triggers, give it a name and teach it a different response. The point is to make another action possible.</p></div>
+<div class="mind-story"><h3>The morning after finishing the book</h3><small>PDF 245–248</small><p>Dweck asks readers to look for an opportunity to learn, choose a concrete plan, anticipate interference and decide how to keep a gain going. She closes by acknowledging that change has left her with challenges as well as a wider life.</p><p class="story-lesson"><b>Lesson</b>Measure progress by how soon you notice an old reaction and what you do after noticing it.</p></div><p class="question"><small>Try it yourself</small>Complete this plan for yourself. When I notice a familiar defensive reaction, I will take one small action and review what happened on a date I choose.</p><div class="row"><a href="#mindset-8">Link to chapter 8</a><a href="#mindset-practice">Continue →</a></div></details></section>
+<section id="mindset-practice" class="knowledge"><small>Practice · An original exercise</small>
+<h2>What would you say next?</h2>
+<p>A learner has spent an hour on a maths problem and tried the same method four times. The answer is still wrong. Pick a reply and see what it might communicate.</p>
+<button type="button">You’re brilliant at maths.</button>
+<button type="button">Keep trying just as hard.</button>
+<button type="button">Show me where you got stuck.</button>
+<output aria-live="polite"></output></section>
+<section><h2>Back to the puzzle</h2><p>The child at the beginning could finally do something the easy puzzles had never required. He could find out what he didn’t understand. The next time you hit that point, try a question small enough for another person to answer. Which step would you check first?</p>
+<h2>About this guide</h2><p>Carol S. Dweck, <i>Mindset: The New Psychology of Success</i>, Random House, updated edition, 2016. The introduction on pages 7–8 identifies the new material on organisations, false growth mindset and changing habits. The author’s research notes begin on page 249. Her reading list begins on page 280.</p>
+<p>The lessons, chapter prompts and practice exercise are interpretations written for Odd Notes.</p>
+<a href="#mindset-guide">↑ Return to the chapter guide</a></section></article></main>
 <footer>Odd Notes <a id="top-link" href="#">Back to top ↑</a></footer>
 <script src="routine.js"></script>
 <script>
@@ -1330,39 +1449,59 @@ for (const bar of document.querySelectorAll('.paths button')) {
   }
 }
 
-const princeSearch = document.getElementById('prince-query')
-const princeSections = [...document.querySelectorAll('#prince-guide details')]
-const princeRead = document.getElementById('prince-read')
-function updatePrince() {
-  const shown = princeSections.filter(section => !section.hidden)
-  princeRead.disabled = !shown.length
-  princeRead.textContent = shown.length && shown.every(section => section.open) ? 'Collapse all' : 'Expand all'
-  document.getElementById('prince-total').textContent = shown.length === 29
-    ? 'Dedication · 26 chapters · 2 companion works'
-    : shown.length ? shown.length + (shown.length === 1 ? ' section found' : ' sections found') : 'No matches. Try a name or a chapter number from 1 to 26.'
-}
-function findPrince() {
-  const query = princeSearch.value.trim().toLowerCase()
-  const num = query.match(/^(?:chapter *)?(\d+)$/)
-  for (const item of princeSections) {
-    item.hidden = num ? item.id !== 'prince-' + Number(num[1]) : !item.textContent.toLowerCase().includes(query)
+function setupGuide(key, description) {
+  const search = document.getElementById(key + '-query')
+  const sections = [...document.querySelectorAll('#' + key + '-guide details')]
+  const readButton = document.getElementById(key + '-read')
+  function updateControls() {
+    const shown = sections.filter(section => !section.hidden)
+    readButton.disabled = !shown.length
+    readButton.textContent = shown.length && shown.every(section => section.open) ? 'Collapse all' : 'Expand all'
+    document.getElementById(key + '-total').textContent = shown.length === sections.length
+      ? description
+      : shown.length ? shown.length + (shown.length === 1 ? ' section found' : ' sections found') : 'No matches. Try a name or a chapter number.'
   }
-  updatePrince()
+  function filterGuide() {
+    const query = search.value.trim().toLowerCase()
+    const num = query.match(/^(?:chapter *)?(\d+)$/)
+    for (const item of sections) {
+      item.hidden = num ? item.id !== key + '-' + Number(num[1]) : !item.textContent.toLowerCase().includes(query)
+    }
+    updateControls()
+  }
+  search.oninput = filterGuide
+  for (const section of sections) section.addEventListener('toggle', updateControls)
+  readButton.onclick = () => {
+    const expand = sections.some(item => !item.hidden && !item.open)
+    for (const item of sections) if (!item.hidden) item.open = expand
+    updateControls()
+  }
+  document.getElementById(key + '-clear').onclick = () => {
+    search.value = ''
+    for (const section of sections) section.open = false
+    filterGuide()
+    search.focus()
+  }
+  updateControls()
+  return () => { search.value = ''; filterGuide() }
 }
-princeSearch.oninput = findPrince
-for (const section of princeSections) section.addEventListener('toggle', updatePrince)
-princeRead.onclick = () => {
-  const expand = princeSections.some(item => !item.hidden && !item.open)
-  for (const item of princeSections) if (!item.hidden) item.open = expand
-  updatePrince()
+const clearGuide = {
+  prince: setupGuide('prince', 'Dedication · 26 chapters · 2 companion works'),
+  mindset: setupGuide('mindset', '8 chapters · 59 stories and examples')
 }
-document.getElementById('prince-clear').onclick = () => {
-  princeSearch.value = ''
-  for (const section of princeSections) section.open = false
-  findPrince()
-  princeSearch.focus()
-}
-updatePrince()
+const practice = document.querySelectorAll('#mindset-practice button')
+const responses = [
+  'This offers reassurance, but it links success to a label. The next wrong answer may make that label feel harder to keep. Ask about a step that already makes sense.',
+  'You noticed the effort. Four identical attempts also tell us the method needs attention. Try drawing the problem or working through a simpler example together.',
+  'This opens a way to diagnose the problem. Ask the learner to explain the last step they understood, try a different approach and check whether they can now solve a similar problem alone.'
+]
+practice.forEach((button, i) => {
+  button.setAttribute('aria-pressed', 'false')
+  button.onclick = () => {
+    for (const option of practice) option.setAttribute('aria-pressed', String(option === button))
+    document.querySelector('#mindset-practice output').value = responses[i]
+  }
+})
 const firstTitle = document.title
 const home = document.getElementById('home')
 const heading = home.querySelector('h1')
@@ -1421,9 +1560,8 @@ function route() {
   const title = active?.querySelector('h1').textContent || selected?.querySelector('h2').textContent
   document.title = title ? title + ' · Odd Notes' : firstTitle
   const group = target?.closest('details')
-  if (group?.hidden && active?.id === 'prince') {
-    princeSearch.value = ''
-    findPrince()
+  if (group?.hidden && clearGuide[active?.id]) {
+    clearGuide[active.id]()
   } else if (group?.hidden) {
     searchLaws.value = ''
     filterLaws()
